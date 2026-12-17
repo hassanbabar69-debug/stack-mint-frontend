@@ -454,44 +454,7 @@ const [loginPassword, setLoginPassword] = useState("");
             {(mutation.error as Error).message}
           </p>
         )}
- {/* <details className="group rounded-xl border border-neutral-800 bg-neutral-900/60 px-4 py-3">
-  <summary className="flex items-center justify-between cursor-pointer list-none [&::-webkit-details-marker]:hidden text-sm text-neutral-300">
-    <span>
-      Scan as a logged-in user <span className="text-neutral-500">(optional)</span>
-    </span>
-    <span className="text-teal-400 transition-transform group-open:rotate-180">▾</span>
-  </summary>
-  <p className="mt-3 text-xs text-neutral-500">
-    Use a test account of your own app. It is used for this scan only and is never stored.
-  </p>
-  <div className="mt-3 flex flex-col sm:flex-row gap-3">
-    <input
-      type="text"
-      value={loginEmail}
-      onChange={(e) => setLoginEmail(e.target.value)}
-      placeholder="Test account email"
-      autoComplete="off"
-      className="w-full h-11 px-4 rounded-xl bg-neutral-900 border border-neutral-800 text-neutral-100 placeholder-neutral-500 focus:outline-none focus:border-teal-400"
-    />
-    <input
-      type="password"
-      value={loginPassword}
-      onChange={(e) => setLoginPassword(e.target.value)}
-      placeholder="Test account password"
-      autoComplete="new-password"
-      className="w-full h-11 px-4 rounded-xl bg-neutral-900 border border-neutral-800 text-neutral-100 placeholder-neutral-500 focus:outline-none focus:border-teal-400"
-    />
-  </div>
-</details>
-{result?.authenticated && (
-  <p className="mt-10 text-center text-sm text-teal-300">Scanned as a logged-in user</p>
-)}
-{result?.protectedPages?.length > 0 && !result?.authenticated && (
-  <div className="mt-10 w-full max-w-4xl rounded-xl border border-amber-500/30 bg-amber-500/10 p-4 text-sm text-amber-200">
-    {result.protectedPages.length} page(s) require login and were not tested: {result.protectedPages.join(", ")}. Add a
-    test account to include them.
-  </div>
-)} */}
+ 
         {mutation.isSuccess && result && (
           <>
             <motion.div
