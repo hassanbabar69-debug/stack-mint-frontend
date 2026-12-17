@@ -12,7 +12,7 @@ import AuthPage from './Auth/Auth.tsx';
 import History from './body/History.tsx';
 import Home from './body/Home.tsx';
 import How from './body/How.tsx';
-import Navbar from './header/navbar.tsx';
+
 import GuestRoute from './components/GuestRoute.tsx';
 import ProtectedRoute from './components/ProtectedRoute.tsx';
 import App from './App.tsx';
