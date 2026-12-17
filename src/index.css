@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+
+
+.hero-background {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #080808;
+  min-height: 100vh;
+}
+
+.hero-background::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 20% 50%,
+      rgba(130, 130, 130, 0.18),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 75% 40%,
+      rgba(80, 80, 80, 0.16),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%,
+      rgba(0, 214, 193, 0.045),
+      transparent 40%
+    );
+
+  filter: blur(75px);
+
+  animation: backgroundFlow 14s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundFlow {
+  0% {
+    transform: translateX(-8%) translateY(-3%);
+  }
+
+  50% {
+    transform: translateX(3%) translateY(4%);
+  }
+
+  100% {
+    transform: translateX(8%) translateY(-2%);
+  }
+}
+
+
+
+
+@import "tailwindcss";
+
+
+
+.hero-background2 {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #080808;
+  
+}
+
+.hero-background2::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    radial-gradient(
+      ellipse at 20% 50%,
+      rgba(130, 130, 130, 0.18),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 75% 40%,
+      rgba(80, 80, 80, 0.16),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 50% 80%,
+      rgba(0, 214, 193, 0.045),
+      transparent 40%
+    );
+
+  filter: blur(75px);
+
+  animation: backgroundFlow 14s ease-in-out infinite alternate;
+}
+
+@keyframes backgroundFlow {
+  0% {
+    transform: translateX(-8%) translateY(-3%);
+  }
+
+  50% {
+    transform: translateX(3%) translateY(4%);
+  }
+
+  100% {
+    transform: translateX(8%) translateY(-2%);
+  }
+}
+
